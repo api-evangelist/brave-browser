@@ -72,7 +72,7 @@ Brave Software builds a privacy-first Chromium-based browser, an independent sea
 
 Everything profiled for Brave is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/brave-browser/](https://apis.io/providers/brave-browser/)** — or go straight to one of the APIs or properties below.
 
-### APIs (27)
+### APIs (33)
 
 - [Brave Browser](https://apis.io/apis/brave-browser/browser/) — Privacy-first Chromium-based browser for Windows, macOS, Linux, Android, and iOS, with built-in tracker and ad blocking (Brave Shields), HTTPS upgrades,…
 - [Brave Search](https://apis.io/apis/brave-browser/search/) — Independent privacy-respecting web search engine backed by Brave's own index. Surfaces the consumer product at search.brave.com and powers the Brave Search API.
@@ -100,7 +100,13 @@ Everything profiled for Brave is published on APIs.io rather than in this reposi
 - [Brave Web API](https://apis.io/apis/brave-browser/brave-browser-web-api/) — The Web API from Brave — 1 operation(s) for web.
 - [Brave News](https://apis.io/apis/brave-browser/news/) — Privacy-preserving news feed integrated into the browser's new tab page, sourced from a curated set of publisher feeds.
 - [Brave Ads API](https://apis.io/apis/brave-browser/brave-ads-api/) — API for managing and reporting on Brave Ads campaigns. Enables advertisers to retrieve campaign details and performance data for privacy-preserving native…
-- [Brave Spell Check API](https://apis.io/apis/brave-browser/brave-browser-spell-check-api/) — The Spell Check API from Brave — 1 operation(s) for spell check.
+- [Brave Admin Keys API](https://apis.io/apis/brave-browser/brave-browser-admin-keys-api/) — The Admin Keys API from Brave, for admin keys.
+- [Brave Api Keys API](https://apis.io/apis/brave-browser/brave-browser-api-keys-api/) — The Api Keys API from Brave, for api keys.
+- [Brave Llm API](https://apis.io/apis/brave-browser/brave-browser-llm-api/) — The Llm API from Brave, for llm.
+- [Brave Me API](https://apis.io/apis/brave-browser/brave-browser-me-api/) — The Me API from Brave, for me.
+- [Brave Usage API](https://apis.io/apis/brave-browser/brave-browser-usage-api/) — The Usage API from Brave, for usage.
+- [Brave Chat Completions API](https://apis.io/apis/brave-browser/brave-browser-chat-completions-api/) — The Chat Completions API from Brave, for chat completions.
+- [Brave Spell Check API](https://apis.io/apis/brave-browser/brave-browser-spell-check-api/) — The Spell Check API from Brave, for spell check.
 
 ### Published properties
 
@@ -110,7 +116,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Brave Browser Agentic Access](https://apis.io/agentic-access/brave-browser/brave-browser-agentic-access/)
+- [Brave Agentic Access](https://apis.io/agentic-access/brave-browser/brave-browser-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [WebSearchResponse](https://apis.io/schemas/brave-browser/brave-browser-web-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Brave Browser Context](https://apis.io/jsonld/brave-browser/brave-browser-context/)
 
 #### Collections (9)
 
@@ -126,31 +144,50 @@ Postman and Open Collection request collections.
 - [Brave Search Images Videos API](https://apis.io/collections/brave-browser/open-brave-browser-videos-api/)
 - [Brave Search Images Web API](https://apis.io/collections/brave-browser/open-brave-browser-web-api/)
 
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Brave Images Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-images-api-phrasing-overlay/)
+- [Brave Local Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-local-api-phrasing-overlay/)
+- [Brave News Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-news-api-phrasing-overlay/)
+- [Brave Spell Check Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-spell-check-api-phrasing-overlay/)
+- [Brave Suggest Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-suggest-api-phrasing-overlay/)
+- [Brave Summarizer Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-summarizer-api-phrasing-overlay/)
+- [Brave Videos Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-videos-api-phrasing-overlay/)
+- [Brave Web Api Phrasing Overlay](https://apis.io/overlays/brave-browser/brave-browser-web-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Brave API Rules](https://apis.io/rules/brave-browser/brave-browser-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Brave Browser Authentication](https://apis.io/security/brave-browser/brave-browser-authentication/)
-- [Brave Browser Domain Security](https://apis.io/security/brave-browser/brave-browser-domain-security/)
-- [Brave Browser Vulnerability Disclosure](https://apis.io/security/brave-browser/brave-browser-vulnerability-disclosure/)
+- [Brave Authentication](https://apis.io/security/brave-browser/brave-browser-authentication/)
+- [Brave Domain Security](https://apis.io/security/brave-browser/brave-browser-domain-security/)
+- [Brave Vulnerability Disclosure](https://apis.io/security/brave-browser/brave-browser-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Brave Browser Plans Pricing](https://apis.io/plans/brave-browser/brave-browser-plans-pricing/)
+- [Brave Plans Pricing](https://apis.io/plans/brave-browser/brave-browser-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Brave Browser Rate Limits](https://apis.io/rate-limits/brave-browser/brave-browser-rate-limits/)
+- [Brave Rate Limits](https://apis.io/rate-limits/brave-browser/brave-browser-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Brave Browser Finops](https://apis.io/finops/brave-browser/brave-browser-finops/)
+- [Brave Finops](https://apis.io/finops/brave-browser/brave-browser-finops/)
 
 ## Where to find this API
 
@@ -158,8 +195,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://brave.com/)
 - [Documentation](https://api-dashboard.search.brave.com/app/documentation)
+- [Getting started](https://api-dashboard.search.brave.com/documentation/quickstart/index.html)
+- [API reference](https://api-dashboard.search.brave.com/documentation)
 - [Pricing](https://ads.brave.com/)
 - [Blog](https://brave.com/blog/index.xml)
+- [Security](https://brave.com/glossary/security/)
+- [Terms of service](https://api-dashboard.search.brave.com/documentation/resources/terms-of-service)
+- [Privacy policy](https://api-dashboard.search.brave.com/documentation/resources/privacy-notice)
 
 ## API Evangelist rating
 
