@@ -105,8 +105,8 @@ Everything profiled for Brave is published on APIs.io rather than in this reposi
 - [Brave Llm API](https://apis.io/apis/brave-browser/brave-browser-llm-api/) — The Llm API from Brave, for llm.
 - [Brave Me API](https://apis.io/apis/brave-browser/brave-browser-me-api/) — The Me API from Brave, for me.
 - [Brave Usage API](https://apis.io/apis/brave-browser/brave-browser-usage-api/) — The Usage API from Brave, for usage.
-- [Brave Chat Completions API](https://apis.io/apis/brave-browser/brave-browser-chat-completions-api/) — The Chat Completions API from Brave, for chat completions.
-- [Brave Spell Check API](https://apis.io/apis/brave-browser/brave-browser-spell-check-api/) — The Spell Check API from Brave, for spell check.
+- [Brave Chat Completions API](https://apis.io/apis/brave-browser/brave-browser-chat-completions-api/) — The Chat Completions API from Brave — 1 operation(s) for chat completions.
+- [Brave Spell Check API](https://apis.io/apis/brave-browser/brave-browser-spell-check-api/) — The Spell Check API from Brave — 2 operation(s) for spell check.
 
 ### Published properties
 
@@ -118,10 +118,28 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Brave Agentic Access](https://apis.io/agentic-access/brave-browser/brave-browser-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
+- [AdminKeyMe](https://apis.io/schemas/brave-browser/brave-browser-admin-key-me/)
+- [AdminKeyPage](https://apis.io/schemas/brave-browser/brave-browser-admin-key-page/)
+- [ApiKeyPage](https://apis.io/schemas/brave-browser/brave-browser-api-key-page/)
+- [ImageSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-image-search-api-response/)
+- [LLMContextAPIResponse](https://apis.io/schemas/brave-browser/brave-browser-llmcontext-apiresponse/)
+- [LLMContextParameters](https://apis.io/schemas/brave-browser/brave-browser-llmcontext-parameters/)
+- [LocalDescriptionsSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-local-descriptions-search-api-response/)
+- [LocalPlaceSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-local-place-search-api-response/)
+- [LocalPoiSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-local-poi-search-api-response/)
+- [NewsSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-news-search-api-response/)
+- [NewsSearchParameters](https://apis.io/schemas/brave-browser/brave-browser-news-search-parameters/)
+- [OpenAIChatRequest](https://apis.io/schemas/brave-browser/brave-browser-open-aichat-request/)
+- [OpenAIChatResponse](https://apis.io/schemas/brave-browser/brave-browser-open-aichat-response/)
+- [SpellCheckSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-spell-check-search-api-response/)
+- [SuggestSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-suggest-search-api-response/)
+- [UsagePage](https://apis.io/schemas/brave-browser/brave-browser-usage-page/)
+- [VideoSearchApiResponse](https://apis.io/schemas/brave-browser/brave-browser-video-search-api-response/)
+- [VideoSearchParameters](https://apis.io/schemas/brave-browser/brave-browser-video-search-parameters/)
 - [WebSearchResponse](https://apis.io/schemas/brave-browser/brave-browser-web-search-response/)
 
 #### JSON-LD (1)
@@ -205,16 +223,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.5** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 34.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 46.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 36.8 |
+| Contract quality | 52.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 21.1 |
+| Access clarity | 25.5 |
 
 **Agent readiness 22.7** — agent-aware
 
@@ -241,6 +259,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.4** — Horizontal (data, software, accessibility, platform)
 
